@@ -41,7 +41,7 @@ Light.torchColor = function (style, out) {
   out[0] = r; out[1] = g; out[2] = b; return out;
 };
 const _ls = [0, 0, 0];
-const rnd = (a, b) => a + Math.floor(Math.random() * (b - a));      // Main.rand.Next(a, b)
+// (rnd already defined in tileframe.js) const rnd = (a, b) => a + Math.floor(Math.random() * (b - a));      // Main.rand.Next(a, b)
 /* returns true and fills out=[r,g,b] when tile t (with frame fx,fy) emits light */
 Light.tileSrc = function (t, fx, fy, out) {
   let r = 0, g = 0, b = 0; const mt = Light.mtc, pulse = 270 - mt;
